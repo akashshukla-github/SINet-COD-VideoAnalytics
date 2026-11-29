@@ -10,6 +10,7 @@ Faculty: **Prof. Prithwijit Guha**
 🌐 **[Project Report Webpage](https://akashshukla-github.github.io/SINet-COD-VideoAnalytics/?v=3)** &nbsp;·&nbsp;
 📊 **[Presentation (PPT)](assets/ppt/SINet_COD_Presentation.pptx)** &nbsp;·&nbsp;
 📓 **[All code, explained (notebook)](SINet_Complete_Code_Explained.ipynb)** &nbsp;·&nbsp;
+📄 **[Project Report (PDF)](SINet_COD_Project_Report.pdf)** &nbsp;·&nbsp;
 ▶️ **[Run in Colab](https://colab.research.google.com/github/akashshukla-github/SINet-COD-VideoAnalytics/blob/main/SINet_Colab_Demo.ipynb)**
 
 <img src="assets/img/camouflagedtask.png" width="92%" alt="Image, generic segmentation, salient object detection and camouflaged object detection">
