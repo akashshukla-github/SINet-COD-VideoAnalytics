@@ -1,0 +1,7 @@
+# Modern image/video inference dependencies; choose compatible CPU/GPU builds.
+# Legacy code/requirement.txt is preserved for historical reference.
+torch
+torchvision
+numpy
+scipy
+opencv-python

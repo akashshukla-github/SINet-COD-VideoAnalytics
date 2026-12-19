@@ -31,6 +31,10 @@ We study **SINet** (Search & Identification Network, Fan et al., CVPR 2020) [1],
 
 ---
 
+## Reproducibility and scope
+
+This is a **team course project that studies and extends a published, pretrained model**, not a claim that our group designed or trained the original SINet. The benchmark numbers below are attributed to the original work. The repository currently contains scripts and generated-figure assets, but the `results/` folder has no committed `our_metrics.json`, evaluation panels or video tracks. Run the scripts with authorized test data, a pretrained checkpoint from the original authors and (for video) your own input clip before reporting new quantitative results. The image evaluation's F-score is computed at a fixed 0.5 threshold; it is not directly interchangeable with the paper's weighted F-measure. The tracking extension uses a largest-connected-component heuristic, not a fully evaluated multi-object tracker.
+
 ## Table of Contents
 1. [Introduction](#1-introduction)
 2. [Brief Literature Review](#2-brief-literature-review)
@@ -283,12 +287,13 @@ SINet's *search → identify* design (RF, PDC and Gaussian Search Attention) out
     └── video_inference.py               # OURS: video extension
 ```
 
-**Quick start (Colab, free GPU):** open the Colab link above → Runtime → T4 GPU → Run all.
+**Quick start (Colab):** open the Colab link above → select a GPU runtime if available → run the setup and image cells. Obtain the pretrained checkpoint and test data from the original authors if download quotas prevent automatic access. Upload your own `input.mp4` in `code/` before running the video cell.
 
 **Local:**
 ```bash
 cd code
-pip install torch torchvision opencv-python numpy scipy
+# Select a compatible PyTorch / torchvision build for your CPU or GPU.
+pip install -r requirements-inference.txt
 # download SINet_40.pth and the test set from https://github.com/DengPingFan/SINet#22-usage
 python test_images.py --model_path SINet_40.pth --data_root ./Dataset/TestDataset --dataset COD10K --limit 300
 python video_inference.py --video input.mp4 --model_path SINet_40.pth --out_dir ../results/video
